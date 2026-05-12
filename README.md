@@ -1,0 +1,139 @@
+# NoArt.
+
+> Minimalistisch. Zeitlos. Authentisch.
+
+A minimalist art portfolio website showcasing 3D-textured paintings. Built with vanilla HTML, CSS, and JavaScript — no frameworks, no build tools, just clean and fast web standards.
+
+---
+
+## Live Preview
+
+[cedricseidel.github.io/NoArt./](https://cedricseidel.github.io/NoArt./)
+
+---
+
+## Features
+
+- **Hero section** with a ping-pong video loop that respects `prefers-reduced-motion`
+- **Gallery** showcasing artwork with parallax scroll effects
+- **About** section with animated stat counters
+- **Location** with embedded Google Maps
+- **Contact form** with client-side validation
+- **Dark / Light theme** toggle with `localStorage` persistence and `prefers-color-scheme` detection
+- **Scroll animations** using `IntersectionObserver` (fade-up, fade-left, fade-right, parallax)
+- **Mobile navigation** with hamburger menu, overlay, and focus trap
+- **Legal overlays** (Impressum & Datenschutz) with full keyboard accessibility and focus trap
+- **Accessible** — semantic HTML, ARIA roles, keyboard-navigable modals
+- **Responsive** — mobile-first layout that works across all screen sizes
+
+---
+
+## Project Structure
+
+```
+NoArt./
+├── index.html              # Main entry point
+├── LICENSE
+└── src/
+    ├── assets/
+    │   ├── icons/
+    │   │   ├── icon-192.svg
+    │   │   └── icon-512.svg
+    │   └── images/
+    │       └── portrait.jpg
+    ├── css/
+    │   ├── styles.css      # Aggregator — imports all modules
+    │   ├── base.css        # Design tokens, reset, global keyframes
+    │   ├── layout.css      # Grid, flex containers, section wrappers
+    │   ├── components.css  # Navbar, buttons, forms, cards, modals
+    │   ├── sections.css    # Hero, gallery, about, location, contact, footer
+    │   ├── themes.css      # Dark / light theme overrides
+    │   └── responsive.css  # Breakpoint-specific overrides
+    └── js/
+        ├── main.js         # Entry point — bootstraps all modules
+        ├── animations.js   # Hero fade-in & video ping-pong loop
+        ├── contact.js      # Contact form validation & fetch submit
+        ├── legal.js        # Impressum / Datenschutz overlay logic
+        ├── navigation.js   # Navbar scroll state, smooth scroll, mobile menu
+        ├── performance.js  # Visibility-change animation pause
+        ├── scroll.js       # IntersectionObserver scroll effects & parallax
+        └── theme.js        # Dark / light theme toggle & persistence
+```
+
+---
+
+## Getting Started
+
+No build step required. Open `index.html` directly in a browser or serve it with any static file server:
+
+```bash
+# Python
+python3 -m http.server 8080
+
+# Node.js (npx)
+npx serve .
+```
+
+Then open [http://localhost:8080](http://localhost:8080).
+
+> **Note:** The contact form submits to `/api/contact`. You need a backend endpoint or a service like [Formspree](https://formspree.io) for it to work in production.
+
+---
+
+## Tech Stack
+
+| Layer      | Technology                        |
+|------------|-----------------------------------|
+| Markup     | HTML5 (semantic)                  |
+| Styling    | CSS3 (custom properties, `@import`) |
+| Scripting  | Vanilla JS (ES Modules)           |
+| Typography | [Host Grotesk](https://fonts.google.com/specimen/Host+Grotesk) via Google Fonts |
+| Images     | Pexels (placeholder), local portrait |
+
+---
+
+## CSS Architecture
+
+Styles are split into purpose-specific modules and aggregated via `@import` in `styles.css`:
+
+| File             | Responsibility                                         |
+|------------------|--------------------------------------------------------|
+| `base.css`       | Design tokens (CSS custom properties), reset, keyframes |
+| `layout.css`     | Page layout, section structure, grid/flex containers   |
+| `components.css` | Reusable UI components (navbar, buttons, forms, cards) |
+| `sections.css`   | Section-specific styles (hero, gallery, about, …)     |
+| `themes.css`     | `[data-theme="dark"]` and `[data-theme="light"]` overrides |
+| `responsive.css` | Responsive breakpoints for mobile, tablet, desktop    |
+
+---
+
+## JavaScript Modules
+
+All modules are pure ES modules with no external dependencies. `main.js` imports and initialises each one after `DOMContentLoaded`.
+
+| Module           | Responsibility                                              |
+|------------------|-------------------------------------------------------------|
+| `navigation.js`  | Navbar scroll class, smooth anchor scroll, mobile drawer   |
+| `scroll.js`      | `IntersectionObserver` for scroll animations and parallax  |
+| `animations.js`  | Hero title fade-in, video ping-pong loop                   |
+| `theme.js`       | Theme toggle, `localStorage` persistence, system preference |
+| `contact.js`     | Form validation, `fetch` submit, status feedback           |
+| `legal.js`       | Modal open/close, focus trap, `Escape` key handler         |
+| `performance.js` | Pause CSS animations when tab is hidden                    |
+
+---
+
+## Accessibility
+
+- Semantic landmarks (`<nav>`, `<main>`, `<footer>`)
+- All interactive elements are keyboard accessible
+- Modal overlays trap focus and restore it on close
+- `aria-hidden`, `aria-expanded`, `aria-modal`, `role="dialog"` used correctly
+- `prefers-reduced-motion` respected in video and parallax
+- `prefers-color-scheme` detected for initial theme
+
+---
+
+## License
+
+[MIT](LICENSE) — © 2026 NoArt.
