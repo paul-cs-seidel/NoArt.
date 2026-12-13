@@ -233,6 +233,10 @@
   justify-content: center;
 }
 
+.about-visual .parallax-wrapper {
+  width: 100%;
+}
+
 .placeholder-about-image {
   width: 100%;
   aspect-ratio: 3 / 4;
