@@ -132,12 +132,7 @@
   --content-section-padding-block: var(--space-6xl);
   
   /* Border Radius */
-  --radius-sm: 0.75rem;
-  --radius-md: 1rem;
-  --radius-lg: 1.5rem;
-  --radius-xl: 2rem;
-  --radius-2xl: 2.5rem;
-  --radius-full: 9999px;
+  --radius: 4px;
 
   /* Safe-area Insets fuer iOS Safari (Dynamic Island / Notch) */
   --safe-area-top: env(safe-area-inset-top, 0px);

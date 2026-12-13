@@ -151,7 +151,7 @@
   
   .about-stats::-webkit-scrollbar-thumb { 
     background: rgba(255,255,255,0.06); 
-    border-radius: 8px; 
+    border-radius: var(--radius);
   }
 
   /* Mobile Navigation - Hamburger Menu */
@@ -246,7 +246,7 @@
 @media (width <= 640px) {
   /* Hero */
   .hero-line.hero-main {
-    font-size: clamp(2.5rem, 9.5vw, 6rem);
+    font-size: 29vw;
   }
 
   /* About Stats */
@@ -378,11 +378,6 @@
 
   .hamburger-line {
     width: 20px;
-  }
-
-  /* Hero */
-  .hero-line.hero-main {
-    font-size: clamp(2rem, 15vw, 4rem);
   }
 
   .scroll-indicator {

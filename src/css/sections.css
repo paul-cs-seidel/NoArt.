@@ -59,7 +59,6 @@
   animation: 
     hero-fade-in 1s ease-out 0.5s forwards,
     hero-float 8s ease-in-out 1.5s infinite;
-  max-width: 1000px;
   width: 100%;
   display: flex;
   align-items: center;
@@ -70,7 +69,7 @@
 .hero-line.hero-main {
   display: block;
   grid-area: main;
-  font-size: clamp(4rem, 12vw, 12rem);
+  font-size: min(26vw, 60vh);
   opacity: 0;
   transform: translateY(40px);
   animation: hero-line-in 0.8s ease-out forwards;
@@ -245,7 +244,7 @@
   align-items: center;
   justify-content: center;
   background: var(--bg-elevated);
-  border-radius: var(--radius-xl);
+  border-radius: var(--radius);
   color: var(--fg-muted);
   font-size: var(--font-size-xl);
   box-shadow: none;
@@ -334,7 +333,7 @@
   width: 100%;
   aspect-ratio: 1 / 1;
   max-height: 720px;
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius);
   overflow: hidden;
   box-shadow: none;
   display: grid;

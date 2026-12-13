@@ -16,17 +16,17 @@ export default {
     if (request.method !== 'POST') return fail(405, 'Diese Anfrage ist nicht erlaubt.');
 
     const { success } = await env.LIMITER.limit({ key: request.headers.get('CF-Connecting-IP') ?? '' });
-    if (!success) return fail(429, 'Zu viele Nachrichten. Bitte versuchen Sie es in einer Minute erneut.');
+    if (!success) return fail(429, 'Das waren zu viele Nachrichten auf einmal. Versuch es in einer Minute noch mal.');
 
     const input = await request.json().catch(() => null);
     const data = {};
     for (const [field, limit] of Object.entries(LIMITS)) {
       const value = typeof input?.[field] === 'string' ? input[field].trim() : '';
-      if (!value) return fail(400, 'Bitte füllen Sie alle Felder aus.');
-      if (value.length > limit) return fail(400, 'Ihre Eingabe ist zu lang.');
+      if (!value) return fail(400, 'Bitte füll noch alle Felder aus.');
+      if (value.length > limit) return fail(400, 'Das ist leider zu lang.');
       data[field] = field === 'message' ? value : value.replace(/\s+/g, ' ');
     }
-    if (!EMAIL.test(data.email)) return fail(400, 'Bitte geben Sie eine gültige E-Mail-Adresse ein.');
+    if (!EMAIL.test(data.email)) return fail(400, 'Die E-Mail-Adresse stimmt so noch nicht.');
 
     try {
       await env.EMAIL.send({
@@ -38,7 +38,7 @@ export default {
       });
     } catch (error) {
       console.error(error.code, error.message);
-      return fail(502, 'Die Nachricht konnte nicht zugestellt werden. Bitte schreiben Sie an info@paul-seidel.com.');
+      return fail(502, 'Das hat nicht geklappt. Schreib mir sonst an info@paul-seidel.com.');
     }
     return Response.json({ ok: true }, { headers: cors });
   },

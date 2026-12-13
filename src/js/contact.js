@@ -32,14 +32,14 @@ export function initializeContactForm() {
     };
 
     if (!data.name || !data.email || !data.message) {
-      showStatus('Bitte füllen Sie alle Felder aus.', true);
+      showStatus('Bitte füll noch alle Felder aus.', true);
       contactForm.querySelector('[name="name"]')?.focus();
       return;
     }
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(data.email)) {
-      showStatus('Bitte geben Sie eine gültige E-Mail-Adresse ein.', true);
+      showStatus('Die E-Mail-Adresse stimmt so noch nicht.', true);
       contactForm.querySelector('[name="email"]')?.focus();
       return;
     }
@@ -72,14 +72,14 @@ export function initializeContactForm() {
       const result = await response.json();
 
       if (result.ok) {
-        showStatus('Vielen Dank für Ihre Nachricht! Wir werden uns bald bei Ihnen melden.', false);
+        showStatus('Danke, deine Nachricht ist raus. Ich melde mich bei dir.', false);
         contactForm.reset();
       } else {
-        showStatus(result.error || 'Beim Senden ist ein Fehler aufgetreten.', true);
+        showStatus(result.error || 'Das hat nicht geklappt. Schreib mir sonst an info@paul-seidel.com.', true);
       }
     } catch (error) {
       console.warn('Contact form submission failed:', error);
-      showStatus('Netzwerkfehler: Nachricht konnte nicht gesendet werden.', true);
+      showStatus('Keine Verbindung. Versuch es noch mal oder schreib an info@paul-seidel.com.', true);
     } finally {
       if (submitBtn) {
         if (btnTextEl && originalText) btnTextEl.textContent = originalText;
