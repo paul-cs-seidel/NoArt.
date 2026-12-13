@@ -3,29 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>NoArt. - Minimalistisch. Zeitlos. Authentisch.</title>
+    <title>NoArt. - Gemälde aus Code</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600;700;800&display=swap"/>
     
     <!-- Stylesheets -->
     <link rel="stylesheet" href="src/css/styles.css" />
-    <meta name="description" content="NoArt. präsentiert minimalistische 3D-Kunst mit eleganten Akzenten. Erleben Sie zeitlose Ästhetik in ihrer reinsten Form." />
+    <meta name="description" content="NoArt. zeigt drei Landschaften aus Living Canvas, die kein Pinsel gemalt hat. Jedes Bild entsteht Strich für Strich aus Code." />
     <meta property="og:site_name" content="NoArt." />
-    <meta property="og:title" content="NoArt. - Minimalistisch. Zeitlos. Authentisch." />
-    <meta property="og:description" content="NoArt. präsentiert minimalistische 3D-Kunst mit eleganten Akzenten." />
+    <meta property="og:title" content="NoArt. - Gemälde aus Code" />
+    <meta property="og:description" content="NoArt. zeigt drei Landschaften aus Living Canvas, die kein Pinsel gemalt hat. Jedes Bild entsteht Strich für Strich aus Code." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://cedricseidel.github.io/NoArt./" />
-    <meta property="og:image" content="https://raw.githubusercontent.com/CedricSeidel/NoArt./main/src/assets/icons/icon-512.svg" />
+    <meta property="og:url" content="https://paul-cs-seidel.github.io/NoArt./" />
+    <meta property="og:image" content="https://paul-cs-seidel.github.io/NoArt./src/assets/images/paintings/share.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="NoArt. Portrait" />
+    <meta property="og:image:alt" content="Harbour Dawn: Boote auf blaugrauem Wasser, darüber eine orange Sonne" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="NoArt. - Minimalistisch. Zeitlos. Authentisch." />
-    <meta name="twitter:description" content="NoArt. präsentiert minimalistische 3D-Kunst mit eleganten Akzenten." />
-    <meta name="twitter:image" content="https://raw.githubusercontent.com/CedricSeidel/NoArt./main/src/assets/icons/icon-512.svg" />
-    <meta name="twitter:image:alt" content="NoArt. Portrait" />
+    <meta name="twitter:title" content="NoArt. - Gemälde aus Code" />
+    <meta name="twitter:description" content="NoArt. zeigt drei Landschaften aus Living Canvas, die kein Pinsel gemalt hat. Jedes Bild entsteht Strich für Strich aus Code." />
+    <meta name="twitter:image" content="https://paul-cs-seidel.github.io/NoArt./src/assets/images/paintings/share.jpg" />
+    <meta name="twitter:image:alt" content="Harbour Dawn: Boote auf blaugrauem Wasser, darüber eine orange Sonne" />
     <meta name="theme-color" content="#fefdfb" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="./src/assets/icons/icon-192.svg" type="image/svg+xml" />
@@ -107,30 +107,31 @@
 
       <section class="gallery-intro" data-scroll="fade-up">
         <div class="section-content">
-          <h1 class="gallery-title" data-scroll="fade-up">Kollektion 2024</h1>
+          <h1 class="gallery-title" data-scroll="fade-up">Drei Gemälde aus Code</h1>
           <p class="gallery-subtitle" data-scroll="fade-up">
-            Minimalistische Kunst mit haptischen 3D-Texturen
+            Landschaften, Strich für Strich gemalt, ohne Pinsel
           </p>
         </div>
       </section>
 
       <section class="content-section" id="gallery" data-scroll="parallax-slow">
         <div class="content-section__text" data-scroll="fade-right">
-          <h2 data-scroll="fade-up">Anthrazit Textur</h2>
+          <h2 data-scroll="fade-up">Silent River</h2>
           <p data-scroll="fade-up">
-            2024 - Acryl mit 3D-Struktur. Ein Werk, das die Essenz von NoArt.
-            verkörpert. Die tiefe, fast schwarze Farbe und die ausgeprägte
-            Textur schaffen ein Gefühl von Ruhe und Beständigkeit.
+            Ein grauer Morgen am Fluss. Schilf, ein paar Bäume, ein Boot. Fast ohne Farbe, und gerade deshalb ruhig.
+          </p>
+          <p class="painting-meta" data-scroll="fade-up">
+            <a href="https://livingcanvas.cedricseidel.workers.dev/?n=4">Nr. 4 von 14, beim Malen zusehen</a>
           </p>
         </div>
-        <div
-          class="content-section__image"
-          data-scroll="fade-left"
-          aria-label="Anthrazit Textur Kunstwerk"
-        >
+        <div class="content-section__image" data-scroll="fade-left">
           <img
-            src="https://images.pexels.com/photos/1572386/pexels-photo-1572386.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
-            alt="Minimalistisches schwarz-weißes abstraktes Gemälde mit fließenden Mustern"
+            src="src/assets/images/paintings/silent-river.webp"
+            srcset="src/assets/images/paintings/silent-river-800.webp 800w, src/assets/images/paintings/silent-river.webp 1600w"
+            sizes="(width <= 768px) 100vw, 50vw"
+            width="1600"
+            height="1067"
+            alt="Ein stiller Fluss zwischen Schilf und grauen Bäumen, in der Ferne ein kleines Boot"
             loading="lazy"
           />
         </div>
@@ -138,21 +139,22 @@
 
       <section class="content-section reversed" data-scroll="parallax-medium">
         <div class="content-section__text" data-scroll="fade-left">
-          <h2 data-scroll="fade-up">Gebrochenes Weiß</h2>
+          <h2 data-scroll="fade-up">Winter Morning</h2>
           <p data-scroll="fade-up">
-            2024 - Minimalistisches Gemälde. Die subtile Nuance von Weiß,
-            kombiniert mit einer feinen, fast unsichtbaren Struktur, lädt zur
-            Kontemplation ein und fügt sich nahtlos in jeden Raum ein.
+            Schnee ist nie nur weiß. Hier liegen Blau, Violett und ein Rest Morgenlicht darin, dazwischen nur eine dunkle Hecke und kahle Bäume.
+          </p>
+          <p class="painting-meta" data-scroll="fade-up">
+            <a href="https://livingcanvas.cedricseidel.workers.dev/?n=9">Nr. 9 von 14, beim Malen zusehen</a>
           </p>
         </div>
-        <div
-          class="content-section__image"
-          data-scroll="fade-right"
-          aria-label="Gebrochenes Weiß Kunstwerk"
-        >
+        <div class="content-section__image" data-scroll="fade-right">
           <img
-            src="https://images.pexels.com/photos/1573434/pexels-photo-1573434.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
-            alt="Abstrakte Komposition in gedämpften Grautönen mit expressionistischem Stil"
+            src="src/assets/images/paintings/winter-morning.webp"
+            srcset="src/assets/images/paintings/winter-morning-800.webp 800w, src/assets/images/paintings/winter-morning.webp 1600w"
+            sizes="(width <= 768px) 100vw, 50vw"
+            width="1600"
+            height="1067"
+            alt="Verschneites Feld mit kahlen Bäumen und einer dunklen Hecke unter blassem Morgenhimmel"
             loading="lazy"
           />
         </div>
@@ -160,21 +162,22 @@
 
       <section class="content-section" data-scroll="parallax-fast">
         <div class="content-section__text" data-scroll="fade-right">
-          <h2 data-scroll="fade-up">Tiefblaue Komposition</h2>
+          <h2 data-scroll="fade-up">Harbour Dawn</h2>
           <p data-scroll="fade-up">
-            2024 — Eine kraftvolle, tiefblaue Komposition mit ausgeprägter
-            Pinselstruktur. Das Spiel von kühlen Blautönen und starken,
-            texturierten Zügen erzeugt eine dynamische, fast maritime Spannung.
+            Blauer Dunst und eine einzige warme Farbe. Das Orange der Sonne taucht im Wasser noch einmal auf, sonst bleibt alles kühl.
+          </p>
+          <p class="painting-meta" data-scroll="fade-up">
+            <a href="https://livingcanvas.cedricseidel.workers.dev/?n=12">Nr. 12 von 14, beim Malen zusehen</a>
           </p>
         </div>
-        <div
-          class="content-section__image"
-          data-scroll="fade-left"
-          aria-label="Bordeaux Akzent Kunstwerk"
-        >
+        <div class="content-section__image" data-scroll="fade-left">
           <img
-            src="https://images.pexels.com/photos/1762973/pexels-photo-1762973.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
-            alt="Dynamische abstrakte Malerei in tiefen Blautönen mit texturierten Pinselstrichen"
+            src="src/assets/images/paintings/harbour-dawn.webp"
+            srcset="src/assets/images/paintings/harbour-dawn-800.webp 800w, src/assets/images/paintings/harbour-dawn.webp 1600w"
+            sizes="(width <= 768px) 100vw, 50vw"
+            width="1600"
+            height="1067"
+            alt="Boote auf blaugrauem Wasser, darüber eine orange Sonne und ihr Spiegelbild"
             loading="lazy"
           />
         </div>
@@ -187,35 +190,34 @@
               <h2 class="section-title" data-scroll="fade-up">Über NoArt.</h2>
               <div class="text-content">
                 <p data-scroll="fade-up">
-                  NoArt. steht für die Reduktion auf das Wesentliche. In einer
-                  Welt voller visueller Überreizung schaffen wir Raum für
-                  Kontemplation durch haptische Erfahrungen.
+                  NoArt. steht für die Reduktion auf das Wesentliche. Kein
+                  Pinsel, keine Leinwand, keine Farbe. Nur Regeln für Himmel,
+                  Wasser, Felder und Bäume.
                 </p>
                 <p data-scroll="fade-up">
-                  Jedes Gemälde entsteht aus der Philosophie des
-                  Weniger-ist-Mehr. Durch die Verwendung 3D-Texturen, erhabener
-                  Strukturen und gezielter Farbakzente entstehen zeitlose
-                  Kunstwerke, die sowohl visuell als auch haptisch berühren.
+                  Daraus entstehen je Bild rund 6.000 bis 15.000 Striche. Jeder
+                  hat Borsten, ausgefranste Ränder und läuft trocken aus.
+                  Gemalt wird immer nur dazu, gelöscht nie.
                 </p>
                 <p data-scroll="fade-up">
-                  Unsere Arbeiten erforschen das Spannungsfeld zwischen glatter
-                  Oberfläche und strukturierter Tiefe, zwischen minimalistischer
-                  Zurückhaltung und subtiler Akzentuierung.
+                  Zufall allein sieht nur nach Rauschen aus. Malerisch wird ein
+                  Bild erst durch Reihenfolge und Zurückhaltung: Schichten,
+                  Strichrichtung, wenige Farben.
                 </p>
               </div>
 
               <div class="about-stats">
                 <div class="stat-item">
-                  <span class="stat-number" data-count="50">0</span>
-                  <span class="stat-label">Kunstwerke</span>
+                  <span class="stat-number">14</span>
+                  <span class="stat-label">Gemälde in Living Canvas</span>
                 </div>
                 <div class="stat-item">
-                  <span class="stat-number" data-count="3">0</span>
-                  <span class="stat-label">Jahre Erfahrung</span>
+                  <span class="stat-number">3</span>
+                  <span class="stat-label">davon hier</span>
                 </div>
                 <div class="stat-item">
-                  <span class="stat-number" data-count="15">0</span>
-                  <span class="stat-label">Ausstellungen</span>
+                  <span class="stat-number">0</span>
+                  <span class="stat-label">Pinsel</span>
                 </div>
               </div>
             </div>
@@ -244,11 +246,10 @@
         <div class="section-content">
           <div class="section-header">
             <h2 class="section-title" data-scroll="fade-up">
-              Atelier & Ausstellung
+              Aus Kassel
             </h2>
             <p class="section-subtitle" data-scroll="fade-up">
-              Besuchen Sie uns in unserem minimalistischen Atelier im Herzen der
-              Stadt.
+              NoArt. entsteht in Kassel, der Stadt der documenta.
             </p>
           </div>
 
@@ -261,8 +262,8 @@
               >
                 <div class="map-embed">
                   <iframe
-                    title="NoArt Atelier Map"
-                    src="https://www.google.com/maps?q=Kunststraße%2042%2C%2010115%20Berlin&output=embed"
+                    title="Karte von Kassel"
+                    src="https://www.google.com/maps?q=34117%20Kassel&z=13&hl=de&output=embed"
                     width="600"
                     height="400"
                     style="border: 0"
@@ -276,29 +277,24 @@
 
             <div class="location-info">
               <div class="info-block" data-scroll="fade-up">
-                <h3>Adresse</h3>
+                <h3>Standort</h3>
                 <p>
-                  Kunststraße 42<br />
-                  10115 Berlin<br />
-                  Deutschland
+                  34117 Kassel<br />
+                  Hessen, Deutschland
                 </p>
               </div>
 
               <div class="info-block" data-scroll="fade-up">
-                <h3>Öffnungszeiten</h3>
+                <h3>Ausstellung</h3>
                 <p>
-                  Dienstag - Freitag: 10:00 - 18:00<br />
-                  Samstag: 10:00 - 16:00<br />
-                  Sonntag & Montag: Geschlossen
+                  Die Bilder hängen nur online,<br />
+                  dafür rund um die Uhr.
                 </p>
               </div>
 
               <div class="info-block" data-scroll="fade-up">
-                <h3>Besichtigungen</h3>
-                <p>
-                  Private Führungen nach Vereinbarung.<br />
-                  Kontaktieren Sie uns für individuelle Termine.
-                </p>
+                <h3>Fragen</h3>
+                <p>Schreiben Sie einfach eine E-Mail.</p>
               </div>
             </div>
           </div>
@@ -318,20 +314,19 @@
             <div class="contact-info">
               <div class="contact-item" data-scroll="fade-up">
                 <h3>E-Mail</h3>
-                <a href="mailto:hello@noart.gallery">hello@noart.gallery</a>
+                <a href="mailto:info@paul-seidel.com">info@paul-seidel.com</a>
               </div>
 
               <div class="contact-item" data-scroll="fade-up">
-                <h3>Telefon</h3>
-                <a href="tel:+491234567890">+49 (0) 123 456 78 90</a>
+                <h3>Website</h3>
+                <a href="https://paul-seidel.com">paul-seidel.com</a>
               </div>
 
               <div class="contact-item" data-scroll="fade-up">
                 <h3>Social Media</h3>
                 <div class="social-links">
-                  <a href="#" class="social-link">Instagram</a>
-                  <a href="#" class="social-link">LinkedIn</a>
-                  <a href="#" class="social-link">Behance</a>
+                  <a href="https://github.com/paul-cs-seidel" class="social-link">GitHub</a>
+                  <a href="https://www.linkedin.com/in/paul-seidel-858545359/" class="social-link">LinkedIn</a>
                 </div>
               </div>
             </div>
@@ -396,7 +391,7 @@
         <div class="footer-content">
           <div class="footer-brand">
             <a href="#home" class="footer-logo">NoArt.</a>
-            <p>Minimalistische Gemälde mit 3D-Texturen für die Ewigkeit.</p>
+            <p>Gemälde aus Code, aus Kassel.</p>
           </div>
 
           <div class="footer-links">
@@ -415,23 +410,21 @@
               <ul>
                 <li><a href="#impressum">Impressum</a></li>
                 <li><a href="#datenschutz">Datenschutz</a></li>
-                <li><a href="#agb">AGB</a></li>
               </ul>
             </div>
 
             <div class="footer-column">
               <h4>Follow</h4>
               <ul>
-                <li><a href="#">Instagram</a></li>
-                <li><a href="#">LinkedIn</a></li>
-                <li><a href="#">Behance</a></li>
+                <li><a href="https://github.com/paul-cs-seidel">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/paul-seidel-858545359/">LinkedIn</a></li>
               </ul>
             </div>
           </div>
         </div>
 
         <div class="footer-bottom">
-          <p>&copy; 2026 NoArt. Alle Rechte vorbehalten.</p>
+          <p>&copy; <span id="current-year">2026</span> NoArt. Alle Rechte vorbehalten.</p>
         </div>
       </div>
     </footer>
@@ -448,33 +441,19 @@
         <button class="close-legal" aria-label="Schließen">&times;</button>
         <h2 id="impressum-title">Impressum</h2>
         <div class="legal-text">
-          <h3>Angaben gemäß § 5 TMG</h3>
+          <h3>Angaben gemäß § 5 DDG</h3>
           <p>
-            NoArt Gallery<br />
-            Max Mustermann<br />
-            Kunststraße 42<br />
-            10115 Berlin
+            Paul Seidel, Kassel<br />
+            <a href="https://paul-seidel.com/impressum">Vollständiges Impressum mit Anschrift</a>
           </p>
 
           <h3>Kontakt</h3>
           <p>
-            Telefon: +49 (0) 123 456 78 90<br />
-            E-Mail: hello@noart.gallery
+            E-Mail: <a href="mailto:info@paul-seidel.com">info@paul-seidel.com</a>
           </p>
 
-          <h3>Umsatzsteuer-ID</h3>
-          <p>
-            Umsatzsteuer-Identifikationsnummer gemäß §27 a
-            Umsatzsteuergesetz:<br />
-            DE123456789
-          </p>
-
-          <h3>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h3>
-          <p>
-            Max Mustermann<br />
-            Kunststraße 42<br />
-            10115 Berlin
-          </p>
+          <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+          <p>Paul Seidel, Anschrift im vollständigen Impressum.</p>
         </div>
       </div>
     </div>

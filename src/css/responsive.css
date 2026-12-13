@@ -90,6 +90,7 @@
   .content-section {
     gap: var(--space-lg);
     max-width: 100%;
+    min-height: 0;
     width: 100%;
     box-sizing: border-box;
   }
@@ -116,7 +117,7 @@
     width: 100%;
     max-width: 100%;
     aspect-ratio: auto;
-    min-height: 220px;
+    flex: none;
   }
 
   .content-section__image img {

@@ -15,4 +15,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initializeAnimations();
   initializeThemeToggle();
   enablePerformanceOptimizations();
+  document.getElementById('current-year').textContent = new Date().getFullYear();
 });

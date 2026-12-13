@@ -1,14 +1,14 @@
 # NoArt.
 
-> Minimalistisch. Zeitlos. Authentisch.
+> Gemälde aus Code.
 
-A minimalist art portfolio website showcasing 3D-textured paintings. Built with vanilla HTML, CSS, and JavaScript — no frameworks, no build tools, just clean and fast web standards.
+A minimalist gallery for three of the fourteen generative landscapes of [Living Canvas](https://livingcanvas.cedricseidel.workers.dev). Built with vanilla HTML, CSS, and JavaScript — no frameworks, no build tools, just clean and fast web standards.
 
 ---
 
 ## Live Preview
 
-[cedricseidel.github.io/NoArt./](https://cedricseidel.github.io/NoArt./)
+[paul-cs-seidel.github.io/NoArt./](https://paul-cs-seidel.github.io/NoArt./)
 
 ---
 
@@ -16,8 +16,8 @@ A minimalist art portfolio website showcasing 3D-textured paintings. Built with 
 
 - **Hero section** with a ping-pong video loop that respects `prefers-reduced-motion`
 - **Gallery** showcasing artwork with parallax scroll effects
-- **About** section with animated stat counters
-- **Location** with embedded Google Maps
+- **About** section with key figures
+- **Location** Kassel with embedded Google Maps
 - **Contact form** with client-side validation
 - **Dark / Light theme** toggle with `localStorage` persistence and `prefers-color-scheme` detection
 - **Scroll animations** using `IntersectionObserver` (fade-up, fade-left, fade-right, parallax)
@@ -40,7 +40,8 @@ NoArt./
     │   │   ├── icon-192.svg
     │   │   └── icon-512.svg
     │   └── images/
-    │       └── portrait.jpg
+    │       ├── portrait.jpg
+    │       └── paintings/
     ├── css/
     │   ├── styles.css      # Aggregator — imports all modules
     │   ├── base.css        # Design tokens, reset, global keyframes
@@ -88,7 +89,7 @@ Then open [http://localhost:8080](http://localhost:8080).
 | Styling    | CSS3 (custom properties, `@import`) |
 | Scripting  | Vanilla JS (ES Modules)           |
 | Typography | [Host Grotesk](https://fonts.google.com/specimen/Host+Grotesk) via Google Fonts |
-| Images     | Pexels (placeholder), local portrait |
+| Images     | Living Canvas paintings as WebP, local portrait, hero video from Pexels |
 
 ---
 

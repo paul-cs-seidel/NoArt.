@@ -337,8 +337,7 @@
   object-fit: cover;
   object-position: center center;
   display: block;
-  transition: transform var(--transition-slow), filter var(--transition-slow);
-  filter: grayscale(0.2) contrast(1.1);
+  transition: transform var(--transition-slow);
 }
 
 /* Image Hover Effects */
@@ -388,5 +387,14 @@
 
 .content-section__image:hover img {
   transform: scale(1.05);
-  filter: grayscale(0) contrast(1.2) brightness(1.1);
+}
+
+.content-section__text .painting-meta {
+  margin-top: var(--space-lg);
+  font-size: var(--font-size-sm);
+}
+
+.painting-meta a,
+.legal-text a {
+  color: inherit;
 }
