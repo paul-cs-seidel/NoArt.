@@ -25,6 +25,10 @@
   --hero-video-brightness: 0.6;
 }
 
+[data-theme='dark'] .nav-menu {
+  --menu-accent: #f9902d;
+}
+
 [data-theme='dark'] .placeholder-about-image {
   background: var(--bg-elevated);
   color: var(--fg-muted);
