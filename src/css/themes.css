@@ -48,7 +48,7 @@
    -------------------------------------------------------------------------- */
 
 [data-theme='light'] .hero-section {
-  background: var(--bg);
+  background: var(--hero-edge, var(--bg));
 }
 
 [data-theme='light'] .hero-text-container {
