@@ -1,0 +1,11 @@
+{
+  "name": "noart-contact",
+  "main": "index.mjs",
+  "compatibility_date": "2026-11-20",
+  "workers_dev": true,
+  "vars": { "ORIGIN": "https://paul-cs-seidel.github.io" },
+  "send_email": [{ "name": "EMAIL", "destination_address": "info@paul-seidel.com" }],
+  "ratelimits": [
+    { "name": "LIMITER", "namespace_id": "1701", "simple": { "limit": 3, "period": 60 } }
+  ]
+}

@@ -18,7 +18,7 @@ A minimalist gallery for three of the fourteen generative landscapes of [Living 
 - **Gallery** showcasing artwork with parallax scroll effects
 - **About** section with key figures
 - **Location** Kassel with Google Maps that loads only after a click
-- **Contact form** with client-side validation
+- **Contact form** that sends mail through a small Cloudflare Worker
 - **Dark / Light theme** toggle with `localStorage` persistence and `prefers-color-scheme` detection
 - **Scroll animations** using `IntersectionObserver` (fade-up, fade-left, fade-right, parallax)
 - **Mobile navigation** with hamburger menu, overlay, and focus trap
@@ -34,6 +34,7 @@ A minimalist gallery for three of the fourteen generative landscapes of [Living 
 NoArt./
 ├── index.html              # Main entry point
 ├── LICENSE
+├── worker/                 # Cloudflare Worker that mails the contact form
 └── src/
     ├── assets/
     │   ├── fonts/
@@ -80,7 +81,14 @@ npx serve .
 
 Then open [http://localhost:8080](http://localhost:8080).
 
-> **Note:** The contact form submits to `/api/contact`. You need a backend endpoint or a service like [Formspree](https://formspree.io) for it to work in production.
+### Contact form
+
+The form posts to the Worker in `worker/`, which checks the input and mails it through Cloudflare Email Sending. It only answers requests from the live site.
+
+```bash
+node --test "worker/*.test.mjs"
+npx wrangler deploy --cwd worker
+```
 
 ---
 

@@ -2,6 +2,8 @@
  * Kontaktformular Validierung & Submit.
  */
 
+const ENDPOINT = 'https://noart-contact.cedricseidel.workers.dev';
+
 export function initializeContactForm() {
   const contactForm = document.getElementById('contact-form');
   if (!contactForm) return;
@@ -57,9 +59,9 @@ export function initializeContactForm() {
 
     try {
       const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 5000);
+      const timeout = setTimeout(() => controller.abort(), 15000);
 
-      const response = await fetch('/api/contact', {
+      const response = await fetch(ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data),
