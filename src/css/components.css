@@ -499,6 +499,11 @@
   position: relative;
   min-height: auto;
   max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.legal-text {
   overflow-y: auto;
 }
 
