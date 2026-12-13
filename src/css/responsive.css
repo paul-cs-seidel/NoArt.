@@ -70,7 +70,7 @@
 
 @media (width <= 768px) {
   :root {
-    --content-padding-inline: var(--space-md);
+    --content-padding-inline: var(--space-lg);
     --content-padding-block: var(--space-3xl);
     --content-section-padding-block: var(--space-2xl);
   }
@@ -97,13 +97,23 @@
 
   .content-section__text {
     max-width: 100%;
-    padding: var(--space-md);
+    padding: var(--space-md) 0;
     text-align: left;
   }
 
   .content-section__text h2,
   .content-section__text p {
     text-align: left;
+    max-width: 100%;
+  }
+
+  .footer-section.section,
+  .footer-section .section-content {
+    min-height: 0;
+  }
+
+  .footer-links {
+    gap: var(--space-md);
   }
 
   .content-section__image {
@@ -267,7 +277,7 @@
 
 @media (width <= 480px) {
   :root {
-    --content-padding-inline: var(--space-sm);
+    --content-padding-inline: 1.25rem;
     --content-section-padding-block: var(--space-lg);
   }
 
@@ -288,13 +298,34 @@
     font-size: var(--font-size-2xl);
   }
 
+  .gallery-title {
+    font-size: clamp(var(--font-size-4xl), 12vw, var(--font-size-5xl));
+    text-wrap: balance;
+  }
+
+  .about-content .about-stats {
+    align-items: stretch;
+    gap: var(--space-sm);
+  }
+
+  .about-stats .stat-item {
+    flex: 1;
+    aspect-ratio: auto;
+    justify-content: flex-start;
+    padding: var(--space-md) var(--space-sm);
+  }
+
+  .contact-form {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
   .text-content {
     max-width: 100%;
-    padding: 0 var(--space-xs);
+    padding: 0;
   }
 
   .text-content p {
-    font-size: var(--font-size-sm);
+    font-size: var(--font-size-base);
     line-height: var(--line-height-normal);
     text-align: center;
   }
@@ -306,7 +337,6 @@
   .about-stats .stat-item {
     width: clamp(80px, 30vw, 110px);
     min-width: 80px;
-    padding: var(--space-sm);
   }
 
   .stat-number {
@@ -331,7 +361,7 @@
 
 @media (width <= 380px) {
   :root {
-    --content-padding-inline: var(--space-xs);
+    --content-padding-inline: var(--space-md);
     --content-padding-block: var(--space-2xl);
     --content-section-padding-block: var(--space-lg);
   }
@@ -397,13 +427,13 @@
 
   /* Contact & Forms */
   .cta-button {
-    padding: var(--space-sm) var(--space-md);
+    padding: var(--space-md) var(--space-lg);
     font-size: var(--font-size-sm);
   }
 
   /* Footer */
   .footer-section {
-    padding: var(--space-lg) var(--space-sm);
+    padding: var(--space-lg) 0;
   }
 
 }
