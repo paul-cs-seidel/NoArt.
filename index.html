@@ -4,10 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>NoArt. - Gemälde aus Code</title>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600;700;800&display=swap"/>
-    
+    <link rel="preload" href="src/assets/fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+
     <!-- Stylesheets -->
     <link rel="stylesheet" href="src/css/styles.css" />
     <meta name="description" content="NoArt. zeigt drei Landschaften aus Living Canvas, die kein Pinsel gemalt hat. Jedes Bild entsteht Strich für Strich aus Code." />
@@ -85,7 +83,7 @@
             aria-hidden="true"
           >
             <source
-              src="https://videos.pexels.com/video-files/7234931/7234931-uhd_2560_1440_30fps.mp4"
+              src="src/assets/videos/hero.mp4"
               type="video/mp4"
             />
           </video>
@@ -261,16 +259,20 @@
                 aria-hidden="false"
               >
                 <div class="map-embed">
-                  <iframe
-                    title="Karte von Kassel"
-                    src="https://www.google.com/maps?q=34117%20Kassel&z=13&hl=de&output=embed"
-                    width="600"
-                    height="400"
-                    style="border: 0"
-                    allowfullscreen=""
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"
-                  ></iframe>
+                  <template>
+                    <iframe
+                      title="Karte von Kassel"
+                      src="https://www.google.com/maps?q=34117%20Kassel&z=13&hl=de&output=embed"
+                      allowfullscreen
+                    ></iframe>
+                  </template>
+                  <p>
+                    Die Karte kommt von Google Maps. Beim Laden erhält Google
+                    Ihre IP-Adresse und kann Cookies setzen.
+                  </p>
+                  <button type="button" class="cta-button secondary">
+                    <span>Karte laden</span>
+                  </button>
                 </div>
               </div>
             </div>
@@ -507,41 +509,23 @@
             <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.
           </p>
 
-          <h3>4. Inhalte von anderen Anbietern</h3>
+          <h3>4. Karte von Google Maps</h3>
           <p>
-            Die folgenden Inhalte lädt Ihr Browser direkt beim jeweiligen
-            Anbieter. Dieser erhält dabei technisch bedingt Ihre IP-Adresse,
-            Angaben zu Browser und Betriebssystem und die Adresse dieser
-            Website. Dabei können Daten in die USA übermittelt werden. Google
-            LLC und GitHub sind nach eigenen Angaben nach dem EU-US Data Privacy
-            Framework zertifiziert.
+            Schrift, Bilder und Video liegen bei dieser Website selbst. Nur die
+            Karte von Kassel kommt von einem anderen Anbieter: der Google
+            Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Sie
+            lädt erst, wenn Sie auf „Karte laden“ klicken. Dann erhält Google
+            Ihre IP-Adresse, Angaben zu Browser und Betriebssystem und die
+            Adresse dieser Website. Google kann dabei Cookies setzen und den
+            Aufruf Ihrem Google-Konto zuordnen, wenn Sie dort angemeldet sind.
           </p>
-
-          <h4>Schrift von Google Fonts</h4>
           <p>
-            Die Schrift Host Grotesk kommt beim Öffnen der Seite von Servern von
-            Google. Anbieter ist die Google Ireland Limited, Gordon House,
-            Barrow Street, Dublin 4, Irland. Mehr dazu:
+            Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1
+            lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie wird nicht gespeichert: Nach
+            dem Neuladen der Seite ist die Karte wieder aus. Dabei können Daten
+            in die USA übermittelt werden. Google LLC ist nach eigenen Angaben
+            nach dem EU-US Data Privacy Framework zertifiziert. Mehr dazu:
             <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.
-          </p>
-
-          <h4>Video von Pexels</h4>
-          <p>
-            Das Video am Seitenanfang kommt beim Öffnen der Seite von Pexels,
-            einer Marke der Canva Germany GmbH, Pappelallee 78/79, 10437 Berlin.
-            Dabei können die Cookies __cf_bm und _cfuvid des Dienstleisters
-            Cloudflare gesetzt werden. Sie dienen dazu, automatisierte Zugriffe
-            zu erkennen und Besucher mit gleicher IP-Adresse zu unterscheiden.
-            Mehr dazu:
-            <a href="https://www.pexels.com/privacy-policy/">Datenschutzerklärung von Pexels</a>.
-          </p>
-
-          <h4>Karte von Google Maps</h4>
-          <p>
-            Die Karte von Kassel lädt erst, wenn Sie in ihre Nähe scrollen.
-            Anbieter ist ebenfalls die Google Ireland Limited. Google kann dabei
-            auch Cookies setzen und den Aufruf Ihrem Google-Konto zuordnen, wenn
-            Sie dort angemeldet sind.
           </p>
 
           <h3>5. Speicherung in Ihrem Browser</h3>

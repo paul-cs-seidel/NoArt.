@@ -89,7 +89,7 @@ function openMobileMenu() {
   if (overlay) overlay.classList.add('active');
 
   // Prevent body scroll when menu is open
-  document.body.style.overflow = 'hidden';
+  document.documentElement.style.overflow = 'hidden';
 }
 
 function closeMobileMenu() {
@@ -105,5 +105,5 @@ function closeMobileMenu() {
   if (overlay) overlay.classList.remove('active');
   
   // Restore body scroll
-  document.body.style.overflow = '';
+  document.documentElement.style.overflow = '';
 }

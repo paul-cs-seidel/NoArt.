@@ -75,13 +75,6 @@
     --content-section-padding-block: var(--space-2xl);
   }
 
-  /* Prevent horizontal scroll on mobile */
-  html, body {
-    overflow-x: hidden;
-    width: 100%;
-    max-width: 100%;
-  }
-
   .section-title {
     font-size: var(--font-size-4xl);
   }
@@ -128,7 +121,7 @@
 
   /* Map */
   .map-embed {
-    max-height: 320px;
+    aspect-ratio: 4 / 5;
   }
 
   /* About Stats */
@@ -415,6 +408,58 @@
 
 }
 
+
+@supports (-webkit-touch-callout: none) {
+  :root {
+    --hero-bleed: calc(100lvh - 100svh + 5rem);
+    --hero-edge: #a3a3a3;
+  }
+
+  [data-theme='dark'] {
+    --hero-edge: #242525;
+  }
+
+  body:not(:has(.navbar.scrolled, .nav-menu.active, .legal-overlay.active)) {
+    background: var(--hero-edge);
+  }
+
+  .nav-menu,
+  .nav-overlay,
+  .legal-overlay {
+    inset: 0.5rem 0;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+  }
+
+  body:has(.nav-menu.active, .legal-overlay.active) {
+    transition: none;
+  }
+
+  body:has(.legal-overlay.active) {
+    background: var(--bg-elevated);
+  }
+
+  body:has(.nav-menu.active, .legal-overlay.active) > :is(main, footer) {
+    visibility: hidden;
+    transition: visibility 0s 0.5s;
+  }
+}
+
+@media (height <= 560px) {
+  .scroll-indicator {
+    display: none;
+  }
+
+  .nav-menu {
+    gap: 0;
+    justify-content: safe center;
+  }
+
+  .nav-menu .nav-link {
+    padding-block: var(--space-sm);
+  }
+}
 
 /* ========================================================================== 
    10. ACCESSIBILITY & PREFERENCES

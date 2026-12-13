@@ -163,14 +163,11 @@
 
 /* Hero section - Edge-to-Edge, geht bis hinter Dynamic Island */
 .section.hero-section {
-  min-height: calc(100vh + var(--safe-area-top) + var(--safe-area-bottom));
-  min-height: calc(100dvh + var(--safe-area-top) + var(--safe-area-bottom));
-  height: calc(100vh + var(--safe-area-top) + var(--safe-area-bottom));
-  height: calc(100dvh + var(--safe-area-top) + var(--safe-area-bottom));
+  height: calc(100svh + var(--safe-area-top) + var(--safe-area-bottom) + var(--hero-bleed));
   margin: calc(-1 * var(--safe-area-top)) 0 calc(-1 * var(--safe-area-bottom));
   width: 100%;
   max-width: 100%;
-  padding: 0;
+  padding: 0 0 var(--hero-bleed);
   box-sizing: border-box;
   overflow: hidden;
 }

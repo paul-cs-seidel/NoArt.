@@ -92,7 +92,7 @@
 .scroll-indicator {
   position: absolute;
   margin: 0;
-  bottom: var(--space-3xl);
+  bottom: calc(var(--space-3xl) + var(--hero-bleed));
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -284,6 +284,10 @@
   align-items: center;
 }
 
+.location-content {
+  grid-template-columns: 2fr 1fr;
+}
+
 .location-info,
 .contact-info {
   display: grid;
@@ -322,6 +326,10 @@
   align-items: center;
 }
 
+.location-map .parallax-wrapper {
+  width: 100%;
+}
+
 .map-embed {
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -329,6 +337,20 @@
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: none;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: var(--space-lg);
+  background: var(--bg-elevated);
+  text-align: center;
+}
+
+.map-embed p {
+  max-width: 32ch;
+  padding: 0 var(--space-md);
+}
+
+.map-embed:has(iframe) {
   display: block;
 }
 

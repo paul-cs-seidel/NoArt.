@@ -17,7 +17,7 @@ A minimalist gallery for three of the fourteen generative landscapes of [Living 
 - **Hero section** with a ping-pong video loop that respects `prefers-reduced-motion`
 - **Gallery** showcasing artwork with parallax scroll effects
 - **About** section with key figures
-- **Location** Kassel with embedded Google Maps
+- **Location** Kassel with Google Maps that loads only after a click
 - **Contact form** with client-side validation
 - **Dark / Light theme** toggle with `localStorage` persistence and `prefers-color-scheme` detection
 - **Scroll animations** using `IntersectionObserver` (fade-up, fade-left, fade-right, parallax)
@@ -36,12 +36,14 @@ NoArt./
 ├── LICENSE
 └── src/
     ├── assets/
+    │   ├── fonts/
     │   ├── icons/
     │   │   ├── icon-192.svg
     │   │   └── icon-512.svg
-    │   └── images/
-    │       ├── portrait.jpg
-    │       └── paintings/
+    │   ├── images/
+    │   │   ├── portrait.jpg
+    │   │   └── paintings/
+    │   └── videos/
     ├── css/
     │   ├── styles.css      # Aggregator — imports all modules
     │   ├── base.css        # Design tokens, reset, global keyframes
@@ -55,6 +57,7 @@ NoArt./
         ├── animations.js   # Hero fade-in & video ping-pong loop
         ├── contact.js      # Contact form validation & fetch submit
         ├── legal.js        # Impressum / Datenschutz overlay logic
+        ├── map.js          # Loads Google Maps on click
         ├── navigation.js   # Navbar scroll state, smooth scroll, mobile menu
         ├── performance.js  # Visibility-change animation pause
         ├── scroll.js       # IntersectionObserver scroll effects & parallax
@@ -88,8 +91,8 @@ Then open [http://localhost:8080](http://localhost:8080).
 | Markup     | HTML5 (semantic)                  |
 | Styling    | CSS3 (custom properties, `@import`) |
 | Scripting  | Vanilla JS (ES Modules)           |
-| Typography | [Host Grotesk](https://fonts.google.com/specimen/Host+Grotesk) via Google Fonts |
-| Images     | Living Canvas paintings as WebP, local portrait, hero video from Pexels |
+| Typography | [Host Grotesk](https://fonts.google.com/specimen/Host+Grotesk) self-hosted ([SIL OFL](src/assets/fonts/OFL.txt)) |
+| Images     | Living Canvas paintings as WebP, local portrait, self-hosted hero video from Pexels |
 
 ---
 
@@ -120,6 +123,7 @@ All modules are pure ES modules with no external dependencies. `main.js` imports
 | `theme.js`       | Theme toggle, `localStorage` persistence, system preference |
 | `contact.js`     | Form validation, `fetch` submit, status feedback           |
 | `legal.js`       | Modal open/close, focus trap, `Escape` key handler         |
+| `map.js`         | Loads the Google Maps iframe only after a click             |
 | `performance.js` | Pause CSS animations when tab is hidden                    |
 
 ---

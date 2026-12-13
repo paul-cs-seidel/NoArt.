@@ -4,6 +4,7 @@ import { initializeLegalModals } from './legal.js';
 import { initializeContactForm } from './contact.js';
 import { initializeAnimations } from './animations.js';
 import { initializeThemeToggle } from './theme.js';
+import { initializeMap } from './map.js';
 import { enablePerformanceOptimizations } from './performance.js';
 
 // Entry point - initializes all modules when DOM is ready.
@@ -14,6 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initializeContactForm();
   initializeAnimations();
   initializeThemeToggle();
+  initializeMap();
   enablePerformanceOptimizations();
   document.getElementById('current-year').textContent = new Date().getFullYear();
 });
